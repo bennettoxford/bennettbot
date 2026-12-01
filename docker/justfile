@@ -2,7 +2,7 @@ import '../justfile.base'
 
 # Load .env files by default; the project .env lives one directory up
 
-set dotenv-load := true
+set dotenv-load
 set dotenv-filename := ".env"
 
 # used by docker compose

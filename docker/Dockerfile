@@ -25,18 +25,12 @@
 #
 # Create base image with python installed.
 # All Dockerfiles should start from the base-docker image
-#
-# These build args have defaults, but are usually set from docker/.env. They
-# are used in FROM lines, so need to be declared globally and have defaults
-# set.
-ARG UBUNTU_VERSION=24.04
-ARG UV_VERSION=0.13
 
 # DL3007 ignored because base-docker we specifically always want to build on
 # the latest base image, by design.
 #
 # hadolint ignore=DL3007
-FROM ghcr.io/opensafely-core/base-docker:${UBUNTU_VERSION} AS base-python
+FROM ghcr.io/opensafely-core/base-docker:24.04 AS base-python
 
 # we are going to use an apt cache on the host, so disable the default debian
 # docker clean up that deletes that cache on every apt install
@@ -81,7 +75,7 @@ ENV UV_PROJECT_ENVIRONMENT="/opt/venv"
 # See: https://github.com/moby/buildkit/issues/2412 for more infor
 #
 #
-FROM ghcr.io/astral-sh/uv:${UV_VERSION} AS uv-cli
+FROM ghcr.io/astral-sh/uv:0.13 AS uv-cli
 
 ##################################################
 #

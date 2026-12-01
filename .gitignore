@@ -20,3 +20,6 @@ logs
 .venv/
 __pycache__
 htmlcov
+
+# imported renovate just recipes (fetched from https://github.com/bennettoxford/renovate-config)
+justfile.renovate
