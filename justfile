@@ -1,7 +1,7 @@
 import 'justfile.base'
 import? 'justfile.renovate'
 
-set dotenv-load := true
+set dotenv-load
 
 # list available commands
 default:
