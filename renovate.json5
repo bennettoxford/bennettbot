@@ -3,13 +3,5 @@
   "extends": [
     "github>bennettoxford/renovate-config:default.json5",
     "github>bennettoxford/renovate-config:uv-minimumreleaseage-workaround.json5",
-  ],
-  "packageRules": [
-    // temporarily pin ruff until https://github.com/bennettoxford/bennettbot/issues/931
-    {
-      "matchManagers": ["pep621"],
-      "matchDepNames": ["ruff"],
-      "allowedVersions": "<0.16"
-    }
   ]
 }
