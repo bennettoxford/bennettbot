@@ -49,7 +49,7 @@ elif test "$SLACK_BOT_TOKEN" = "changeme" -o -z "$SLACK_BOT_TOKEN" -o "$FORCE_UP
         echo "We need it to automatically setup Bennett Bot's SLACK_BOT_TOKEN and other secrets as a one time thing"
         exit 1
     fi
-    if bw status | grep -q unauthenticated; then
+    if grep -q unauthenticated <<< "$(bw status)"; then
         echo "You are not logged in to bitwarden (org id is bennettinstitute):"
         echo
         echo "   bw login --sso"
