@@ -30,7 +30,7 @@
 # the latest base image, by design.
 #
 # hadolint ignore=DL3007
-FROM ghcr.io/opensafely-core/base-docker:24.04@sha256:df9045bb8fc17f4742eb403e00c31521758e1643ad33eac3660f5f074878e773 AS base-python
+FROM ghcr.io/opensafely-core/base-docker:24.04@sha256:ea132a7898d0278e7eba2c9f332af92dabddc8b64501ae82738f5bdb1787b580 AS base-python
 
 # we are going to use an apt cache on the host, so disable the default debian
 # docker clean up that deletes that cache on every apt install
@@ -75,7 +75,7 @@ ENV UV_PROJECT_ENVIRONMENT="/opt/venv"
 # See: https://github.com/moby/buildkit/issues/2412 for more infor
 #
 #
-FROM ghcr.io/astral-sh/uv:0.13@sha256:c27ad011934a5ce853963fef628d402706dac38f6621bf9ccdae416e8fb225e8 AS uv-cli
+FROM ghcr.io/astral-sh/uv:0.13@sha256:8378047194bd6f361220fb1a9af9cebb3f348ae967f2c7d5997d47fc3dd64fe9 AS uv-cli
 
 ##################################################
 #
