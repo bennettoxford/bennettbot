@@ -31,7 +31,7 @@ distlib==0.4.4
     # via virtualenv
 django-dotenv==1.4.2
     # via bennettbot
-environs==15.2.0
+environs==15.3.0
     # via bennettbot
 fab-classic==1.21.0
     # via bennettbot
@@ -45,7 +45,7 @@ freezegun==1.5.5
     # via pytest-freezer
 google-api-core==2.46.0
     # via google-api-python-client
-google-api-python-client==2.203.0
+google-api-python-client==2.204.1
     # via bennettbot
 google-auth==2.63.4
     # via
@@ -132,7 +132,7 @@ pytest==9.2.0
     #   pytest-env
     #   pytest-freezer
 pytest-cov==7.1.0
-pytest-env==1.8.8
+pytest-env==1.11.1
 pytest-freezer==0.4.9
 python-dateutil==4.0.0
     # via freezegun
@@ -142,7 +142,7 @@ python-dotenv==1.2.4
     # via
     #   environs
     #   pytest-env
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via
     #   bennettbot
     #   pre-commit
@@ -150,8 +150,8 @@ requests==2.34.2
     # via
     #   bennettbot
     #   google-api-core
-ruff==0.17.6
-slack-bolt==1.30.0
+ruff==0.17.7
+slack-bolt==1.31.1
     # via bennettbot
 slack-sdk==3.50.0
     # via slack-bolt
