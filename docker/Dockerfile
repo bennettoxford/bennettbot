@@ -30,7 +30,7 @@
 # the latest base image, by design.
 #
 # hadolint ignore=DL3007
-FROM ghcr.io/opensafely-core/base-docker:24.04@sha256:ea132a7898d0278e7eba2c9f332af92dabddc8b64501ae82738f5bdb1787b580 AS base-python
+FROM ghcr.io/opensafely-core/base-docker:24.04@sha256:c80f8dbe0f89132820f4dd4ddbfcddf0be33221854bd8f8a8488838d3bf682e1 AS base-python
 
 # we are going to use an apt cache on the host, so disable the default debian
 # docker clean up that deletes that cache on every apt install
