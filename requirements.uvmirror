@@ -122,7 +122,7 @@ pyjwt==2.15.1
     # via bennettbot
 pynacl==1.6.2
     # via paramiko
-pyparsing==3.3.3
+pyparsing==3.3.4
     # via
     #   bennettbot
     #   httplib2
@@ -132,7 +132,7 @@ pytest==9.2.0
     #   pytest-env
     #   pytest-freezer
 pytest-cov==7.1.0
-pytest-env==1.11.1
+pytest-env==1.11.2
 pytest-freezer==0.4.9
 python-dateutil==4.0.0
     # via freezegun
@@ -150,8 +150,8 @@ requests==2.34.2
     # via
     #   bennettbot
     #   google-api-core
-ruff==0.17.7
-slack-bolt==1.31.1
+ruff==0.17.8
+slack-bolt==1.31.2
     # via bennettbot
 slack-sdk==3.51.0
     # via slack-bolt
