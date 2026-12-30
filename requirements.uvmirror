@@ -35,7 +35,7 @@ environs==15.3.0
     # via bennettbot
 fab-classic==1.21.0
     # via bennettbot
-filelock==4.6.1
+filelock==4.7.0
     # via
     #   python-discovery
     #   virtualenv
@@ -86,7 +86,7 @@ marshmallow==4.4.0
 mocket==3.15.1
 nodeenv==1.12.0
     # via pre-commit
-opentelemetry-api==1.46.1
+opentelemetry-api==1.46.2
     # via google-api-core
 packaging==26.4
     # via
@@ -94,7 +94,7 @@ packaging==26.4
     #   virtualenv
 paramiko==5.1.0
     # via fab-classic
-platformdirs==4.15.1
+platformdirs==4.16.0
     # via virtualenv
 pluggy==1.7.0
     # via
@@ -103,7 +103,7 @@ pluggy==1.7.0
 pre-commit==4.7.0
 proto-plus==1.29.0
     # via google-api-core
-protobuf==7.37.0
+protobuf==7.37.1
     # via
     #   google-api-core
     #   googleapis-common-protos
@@ -116,7 +116,7 @@ pyasn1-modules==0.4.2
     # via google-auth
 pycparser==3.12 ; implementation_name != 'PyPy' and platform_python_implementation != 'PyPy'
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via pytest
 pyjwt==2.15.1
     # via bennettbot
@@ -136,7 +136,7 @@ pytest-env==1.11.1
 pytest-freezer==0.4.9
 python-dateutil==4.0.0
     # via freezegun
-python-discovery==1.9.14
+python-discovery==1.9.15
     # via virtualenv
 python-dotenv==1.2.4
     # via
@@ -153,7 +153,7 @@ requests==2.34.2
 ruff==0.17.7
 slack-bolt==1.31.1
     # via bennettbot
-slack-sdk==3.51.0
+slack-sdk==3.53.0
     # via slack-bolt
 structlog==26.1.0
     # via bennettbot
@@ -169,7 +169,7 @@ urllib3==2.8.1
     # via
     #   mocket
     #   requests
-virtualenv==21.18.1
+virtualenv==21.19.0
     # via pre-commit
 werkzeug==3.1.9
     # via flask
